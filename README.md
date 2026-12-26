@@ -18,7 +18,7 @@ The SMILE Twitter Emotion dataset was created by Wang, Bo; Tsakalidis, Adam; Lia
 
 ## Installation
 
-To run this project, ensure you have Python 3.6+ installed. Then, install the required packages using pip:
+To run this project, ensure you have Python 3.11+ installed. Then, install the required packages using pip:
 
 ```
 pip install -r requirements.txt

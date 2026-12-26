@@ -3,7 +3,7 @@ numpy==1.25.2
 pandas==1.5.3
 scikit_learn==1.2.2
 seaborn==0.13.2
-torch==2.2.1+cu121
+torch==2.15.0
 tqdm==4.66.2
-transformers==4.38.2
+transformers==5.27.1
 wget==3.2
