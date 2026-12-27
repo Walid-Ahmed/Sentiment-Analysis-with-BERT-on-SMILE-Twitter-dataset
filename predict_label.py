@@ -46,12 +46,12 @@ def predict_label(tweet):
 
   tokenizer = BertTokenizer.from_pretrained('bert-base-uncased', do_lower_case=True)
   # Tokenize and encode the tweet for BERT
-  inputs = tokenizer.encode_plus(
+  inputs = tokenizer(
         tweet,
-        None,
         add_special_tokens=True,
         max_length=256,
-        pad_to_max_length=True,
+        padding='max_length',
+        truncation=True,
         return_attention_mask=True,
         return_tensors='pt',
     )

@@ -49,8 +49,8 @@ def train():
   batch_size = 4
 
 
-  dataset_train=torch.load('data/dataset_train.pt')
-  dataset_val=torch.load('data/dataset_val.pt')
+  dataset_train=torch.load('data/dataset_train.pt', weights_only=False)
+  dataset_val=torch.load('data/dataset_val.pt', weights_only=False)
 
   dataloader_train = DataLoader(
       dataset_train,

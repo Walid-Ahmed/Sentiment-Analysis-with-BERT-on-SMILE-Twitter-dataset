@@ -49,7 +49,7 @@ def evalModel():
   model.to(device)
 
 
-  dataset_val=torch.load('data/dataset_val.pt')
+  dataset_val=torch.load('data/dataset_val.pt', weights_only=False)
 
   dataloader_validation = DataLoader(
       dataset_val,

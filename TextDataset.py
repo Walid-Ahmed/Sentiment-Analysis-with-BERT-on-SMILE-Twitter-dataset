@@ -31,7 +31,7 @@ class TextDataset(Dataset):
         """
         text = self.texts[idx]
         label = self.labels[idx]
-        inputs = self.tokenizer.encode_plus(
+        inputs = self.tokenizer(
             text,
             add_special_tokens=True,
             max_length=self.max_length,
