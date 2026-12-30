@@ -1,9 +1,9 @@
 matplotlib==3.7.1
 numpy==1.25.2
 pandas==1.5.3
-scikit_learn==1.2.2
+scikit_learn==1.5.2
 seaborn==0.13.2
 torch==2.15.0
-tqdm==4.66.2
+tqdm==4.67.3
 transformers==5.27.1
 wget==3.2
